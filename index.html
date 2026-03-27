@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Франшиза Beershop — сеть магазинов крафтового пива</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;600;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=3" />
+</head>
+<body>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"><span class="cursor-text"></span></div>
+  <div class="topbar">
+    <div class="logo">Beershop <span>Franchise</span></div>
+    <nav class="nav" id="main-nav">
+      <a href="#about">О компании</a>
+      <a href="#franchise">Франшиза</a>
+      <a href="gallery.html">Галерея</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Меню" aria-expanded="false">&#9776;</button>
+    <a href="презентация БИР ШОП.pdf" download class="btn btn-ghost">Скачать презентацию</a>
+  </div>
+  <div class="page">
+    <header class="hero">
+      <div class="hero-orbit" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+      <canvas class="hero-particles" aria-hidden="true"></canvas>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Франшиза сети магазинов крафтового пива</p>
+          <h1>
+            <span class="line-wrap"><span class="line-inner">Бизнес, который</span></span>
+            <span class="line-wrap"><span class="line-inner">приносит прибыль</span></span>
+            <span class="line-wrap"><span class="line-inner">в любые времена</span></span>
+          </h1>
+          <p class="lead">
+            Beershop — сеть магазинов крафтового пива с собственным производством
+            и дистрибьюторской компанией. Более 45 розничных точек в Ростовской области.
+            Проверенная бизнес-модель с 2014 года.
+          </p>
+          <div class="cta-row">
+            <a href="презентация БИР ШОП.pdf" download class="btn">Скачать презентацию</a>
+          </div>
+
+          <div id="about" class="usp-card reveal">
+            <h2>О компании</h2>
+            <ul>
+              <li><strong>С 2014 года:</strong> компания открыта в Таганроге, специализируется на продаже пива, раков, снеков и морепродуктов.</li>
+              <li><strong>Собственное производство:</strong> производственная компания «Boiler Store» и дистрибьюторская сеть.</li>
+              <li><strong>Постоянный рост:</strong> открываем более 9 точек каждый год начиная с 2016 года.</li>
+              <li><strong>Бренд «Pro Raki»:</strong> варка раков в магазине и доставка живых/вареных раков — дополнительный заработок бесплатно.</li>
+            </ul>
+          </div>
+
+          <div class="metrics">
+            <div>
+              <span class="metric-value">45+</span>
+              <span class="metric-label">розничных точек</span>
+            </div>
+            <div>
+              <span class="metric-value">13</span>
+              <span class="metric-label">лет в бизнесе</span>
+            </div>
+            <div>
+              <span class="metric-value">1 млн</span>
+              <span class="metric-label">литров пива в месяц</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="photo-grid">
+            <a href="gallery.html" class="photo-tile reveal" style="--delay: 0.1s"><img src="source/compressed_001.jpg" alt="Фасад Beershop" loading="lazy" /></a>
+            <a href="gallery.html" class="photo-tile reveal" style="--delay: 0.25s"><img src="source/compressed_006.jpg" alt="Интерьер магазина" loading="lazy" /></a>
+            <a href="gallery.html" class="photo-tile reveal" style="--delay: 0.4s"><img src="source/compressed_080.jpg" alt="Beer Shop — открытие" loading="lazy" /></a>
+          </div>
+          <div class="floating-badge reveal">
+            <span>Ваша задача –</span>
+            <strong>открыть кран и встречать клиентов!</strong>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="marquee-section">
+      <div class="marquee">
+        <div class="marquee-track">
+          <span>Крафтовое пиво • Раки и морепродукты • Собственное производство • Стабильный бизнес • beershopfranchise.ru</span>
+          <span>Крафтовое пиво • Раки и морепродукты • Собственное производство • Стабильный бизнес • beershopfranchise.ru</span>
+          <span>Крафтовое пиво • Раки и морепродукты • Собственное производство • Стабильный бизнес • beershopfranchise.ru</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="formats" class="formats-section">
+      <div class="section-heading">
+        <p class="eyebrow">О нас</p>
+        <h2>Почему Beershop — это стабильный бизнес</h2>
+        <p>Проверенная годами бизнес-модель с собственным производством, уникальным ассортиментом и легким стартом.</p>
+      </div>
+      <div class="formats-grid">
+        <article class="format-card reveal reveal-up" style="--delay: 0s">
+          <span class="format-tag">Рынок</span>
+          <h3>Стабильный бизнес</h3>
+          <p>Рынок продажи пива в России ежегодно растет — спрос гарантирован.</p>
+        </article>
+        <article class="format-card highlight reveal reveal-up" style="--delay: 0.1s">
+          <span class="format-tag">Производство</span>
+          <h3>Собственное производство</h3>
+          <p>Всегда свежие напитки от нашей производственной компании «Boiler Store».</p>
+        </article>
+        <article class="format-card reveal reveal-up" style="--delay: 0.2s">
+          <span class="format-tag">Уникальность</span>
+          <h3>Аквариумы с раками</h3>
+          <p>Раковарни в фирменных магазинах — наше преимущество перед конкурентами.</p>
+        </article>
+        <article class="format-card reveal reveal-up" style="--delay: 0.3s">
+          <span class="format-tag">Оборудование</span>
+          <h3>Колд-румы и холодильники</h3>
+          <p>Собственное производство холодильных камер (колд-румов), встроенных холодильников и аквариумов.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="stages" class="process-section">
+      <div class="section-heading">
+        <p class="eyebrow">Этапы</p>
+        <h2>Этапы открытия вашего магазина</h2>
+        <p>От регистрации бизнеса до торжественного открытия — полное сопровождение на каждом шаге.</p>
+      </div>
+      <div class="process-grid">
+        <div class="process-steps">
+          <div class="step-card reveal reveal-left" style="--delay: 0s">
+            <span class="step-index">01</span>
+            <h3>Регистрация бизнеса</h3>
+            <p>Юридическое сопровождение при оформлении ИП или ООО.</p>
+          </div>
+          <div class="step-card reveal reveal-left" style="--delay: 0.1s">
+            <span class="step-index">02</span>
+            <h3>Подписание договора</h3>
+            <p>Заключение договора франшизы и получение всех материалов.</p>
+          </div>
+          <div class="step-card reveal reveal-left" style="--delay: 0.2s">
+            <span class="step-index">03</span>
+            <h3>Поиск и ремонт помещения</h3>
+            <p>Система подбора помещения и помощь в проектировании.</p>
+          </div>
+          <div class="step-card reveal reveal-left" style="--delay: 0.3s">
+            <span class="step-index">04</span>
+            <h3>Заказ и установка оборудования</h3>
+            <p>Подбор и монтаж всего необходимого оборудования.</p>
+          </div>
+          <div class="step-card reveal reveal-left" style="--delay: 0.4s">
+            <span class="step-index">05</span>
+            <h3>Закуп товара</h3>
+            <p>Закупка пива, снеков и расходных материалов по выгодным ценам.</p>
+          </div>
+          <div class="step-card reveal reveal-left" style="--delay: 0.5s">
+            <span class="step-index">06</span>
+            <h3>Поиск и обучение персонала</h3>
+            <p>Обучение продавцов и партнера. Предоставим опытного продавца на время найма.</p>
+          </div>
+          <div class="step-card reveal reveal-left" style="--delay: 0.6s">
+            <span class="step-index">07</span>
+            <h3>Маркетинг и реклама</h3>
+            <p>Маркетинговый план, рекламные материалы и запуск продвижения.</p>
+          </div>
+          <div class="step-card reveal reveal-left" style="--delay: 0.7s">
+            <span class="step-index">08</span>
+            <h3>Торжественное открытие</h3>
+            <p>Команда запуска приедет в ваш город для организации открытия.</p>
+          </div>
+        </div>
+        <div class="process-media">
+          <div class="photo-grid">
+            <a href="gallery.html" class="photo-tile reveal reveal-scale" style="--delay: 0.1s"><img src="source/compressed_011.jpg" alt="Пивные краны розлива" loading="lazy" /></a>
+            <a href="gallery.html" class="photo-tile reveal reveal-scale" style="--delay: 0.2s"><img src="source/compressed_010.jpg" alt="Витрина магазина" loading="lazy" /></a>
+            <a href="gallery.html" class="photo-tile reveal reveal-scale" style="--delay: 0.3s"><img src="source/compressed_082.jpg" alt="Beer Shop — вход" loading="lazy" /></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="stats" class="stats-section">
+      <div class="stats-grid">
+        <div class="stat-card reveal reveal-scale" style="--delay: 0s">
+          <span class="stat-value count-up" data-count="45" data-suffix="+">0+</span>
+          <span class="stat-label">действующих розничных точек</span>
+        </div>
+        <div class="stat-card reveal reveal-scale" style="--delay: 0.1s">
+          <span class="stat-value count-up" data-count="13" data-suffix="" data-prefix="">0</span>
+          <span class="stat-label">лет в бизнесе</span>
+        </div>
+        <div class="stat-card reveal reveal-scale" style="--delay: 0.2s">
+          <span class="stat-value count-up" data-count="1" data-suffix=" млн">0 млн</span>
+          <span class="stat-label">литров пива — месячный объём продаж</span>
+        </div>
+        <div class="stat-card reveal reveal-scale" style="--delay: 0.3s">
+          <span class="stat-value count-up" data-count="80" data-suffix="%">0%</span>
+          <span class="stat-label">клиентов компании — постоянные</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="franchise" class="support-section">
+      <div class="section-heading">
+        <p class="eyebrow">Франшиза</p>
+        <h2>Что входит в нашу франшизу</h2>
+        <p>Запустим точку за 3 недели. Полное сопровождение от старта до стабильной прибыли.</p>
+      </div>
+      <div class="support-grid">
+        <article class="support-card reveal reveal-right" style="--delay: 0s">
+          <h3>Бренд и стиль</h3>
+          <p>Зарегистрированный товарный знак, брендбук, фирменный стиль, рекламные материалы и макеты.</p>
+        </article>
+        <article class="support-card reveal reveal-right" style="--delay: 0.1s">
+          <h3>Запуск и обучение</h3>
+          <p>Выезд команды открытия в ваш город, обучение персонала и партнера, опытный продавец на время поиска кадров.</p>
+        </article>
+        <article class="support-card reveal reveal-right" style="--delay: 0.2s">
+          <h3>Поставки и ассортимент</h3>
+          <p>Быстрые поставки свежих напитков от производителя. Система фиксированных и накопительных скидок.</p>
+        </article>
+        <article class="support-card reveal reveal-right" style="--delay: 0.3s">
+          <h3>Сопровождение</h3>
+          <p>Бухгалтерское и юридическое сопровождение, маркетинговый план, программа лояльности UDS, консультации на любом этапе.</p>
+        </article>
+        <article class="support-card reveal reveal-right" style="--delay: 0.4s">
+          <h3>Поддержка бухгалтерии</h3>
+          <p>Полное бухгалтерское сопровождение: ведение учёта, налоговая отчётность, контроль финансов — вы сосредоточены на бизнесе.</p>
+        </article>
+        <article class="support-card reveal reveal-right" style="--delay: 0.5s">
+          <h3>Торговые представители</h3>
+          <p>Персональные торговые представители помогут с ассортиментом, контролем остатков и расширением продаж.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="investment" class="investment-section">
+      <div class="section-heading">
+        <p class="eyebrow">Инвестиции</p>
+        <h2>Стоимость открытия</h2>
+        <p>Размер инвестиций зависит от формата и региона. Мы поможем подобрать оптимальный вариант.</p>
+      </div>
+      <div class="investment-cards">
+        <div class="investment-card reveal reveal-up" style="--delay: 0s">
+          <span class="investment-label">от</span>
+          <span class="investment-price">3.5 <small>млн ₽</small></span>
+          <p>Компактный формат для небольших городов</p>
+        </div>
+        <div class="investment-card highlight reveal reveal-up" style="--delay: 0.1s">
+          <span class="investment-label">до</span>
+          <span class="investment-price">7 <small>млн ₽</small></span>
+          <p>Полноформатный магазин с раковарней и полным ассортиментом</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="regions" class="formats-section">
+      <div class="section-heading">
+        <p class="eyebrow">Регионы</p>
+        <h2>Доступные опции по регионам</h2>
+        <p>Приложения: «Честный знак», «Меркурий», «Маркированная продукция».</p>
+      </div>
+      <div class="formats-grid">
+        <article class="format-card highlight reveal reveal-up" style="--delay: 0s">
+          <span class="format-tag">Зона А</span>
+          <h3>Полный запуск</h3>
+          <p>Ростовская область, Краснодарский край, Воронежская область, Ставропольский край. Выезд команды запуска в полном составе, закупка пива собственного производства «Boiler Store», опытный продавец на время подбора персонала.</p>
+        </article>
+        <article class="format-card reveal reveal-up" style="--delay: 0.1s">
+          <span class="format-tag">Зона Б</span>
+          <h3>Другие регионы РФ</h3>
+          <p>К вам приедет опытный управляющий для открытия точки, возможность закупки пива собственного производства «Boiler Store», опытный продавец на время подбора персонала.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="advantages" class="advantages-section">
+      <div class="section-heading">
+        <p class="eyebrow">Преимущества</p>
+        <h2>Почему Beershop — выгодная франшиза</h2>
+        <p>Проверенный ассортимент, легкий старт и быстрая окупаемость. Для запуска не требуется оформление лицензии.</p>
+      </div>
+
+      <div class="advantages-grid">
+        <article class="advantage-card reveal reveal-up" style="--delay: 0s">
+          <span class="advantage-value" data-count="20" data-suffix=" "><small>мес</small></span>
+          <h3>Окупаемость магазина</h3>
+          <p>Быстрый возврат инвестиций благодаря стабильному спросу и проверенной бизнес-модели.</p>
+        </article>
+        <article class="advantage-card reveal reveal-up" style="--delay: 0.1s">
+          <span class="advantage-value" data-count="21" data-suffix=" "><small>день</small></span>
+          <h3>Запуск точки</h3>
+          <p>Легкий старт: запустим вашу точку всего за 3 недели с полным сопровождением.</p>
+        </article>
+        <article class="advantage-card highlight reveal reveal-up" style="--delay: 0.2s">
+          <span class="advantage-value" data-count="9" data-suffix="+">0+</span>
+          <h3>Новых точек каждый год</h3>
+          <p>Стабильный рост сети каждый год начиная с 2016 года. Проверенная модель масштабирования.</p>
+        </article>
+        <article class="advantage-card reveal reveal-up" style="--delay: 0.3s">
+          <span class="advantage-value" data-count="0" data-suffix="">0</span>
+          <h3>Лицензий нужно для старта</h3>
+          <p>Для запуска магазина не требуется оформление лицензии — легкий вход в бизнес.</p>
+        </article>
+      </div>
+
+      <div class="advantages-cta reveal reveal-scale" style="--delay: 0.3s">
+        <div>
+          <h3>Команда запуска в ваш город!</h3>
+          <p>Мы отправим команду опытных специалистов, которые возьмут на себя организационные процессы. И даже если вы не успеете найти персонал, мы оставим в вашем магазине опытного продавца до момента найма.</p>
+        </div>
+        <a href="tel:88003339961" class="btn">Позвонить: 8 (800) 333 99 61</a>
+      </div>
+    </section>
+
+    <section id="faq" class="faq-section">
+      <div class="section-heading">
+        <p class="eyebrow">Вопросы</p>
+        <h2>Часто задаваемые вопросы</h2>
+      </div>
+      <div class="faq-grid">
+        <details class="faq-item reveal reveal-up" style="--delay: 0s">
+          <summary>В стране кризис, все закрывается. Как вы планируете с этим бороться?</summary>
+          <p>Закрываются неопытные или рискованные проекты. У нас же стабильный рост, а также отлаженное обслуживание и логистика.</p>
+        </details>
+        <details class="faq-item reveal reveal-up" style="--delay: 0.1s">
+          <summary>Будет ли ваша франшиза работать в маленьких городах?</summary>
+          <p>Да, у нас есть опыт открытий как в больших городах, так и в маленьких деревнях.</p>
+        </details>
+        <details class="faq-item reveal reveal-up" style="--delay: 0.2s">
+          <summary>Зачем мне франшиза, если я могу открыть такой бизнес сам?</summary>
+          <p>В любом бизнесе нужен опыт, цена ошибок, пройденных нами намного дороже, чем стоимость франшизы.</p>
+        </details>
+        <details class="faq-item reveal reveal-up" style="--delay: 0.3s">
+          <summary>Почему ваша франшиза стоит денег, если другие компании бесплатно/дешевле?</summary>
+          <p>Бесплатно только сыр в мышеловке. Мы же продаем свой опыт и прибыльный бизнес.</p>
+        </details>
+        <details class="faq-item reveal reveal-up" style="--delay: 0.4s">
+          <summary>Могу ли я приехать в ваш офис или офис партнеров или позвонить им?</summary>
+          <p>Да, конечно. Мы открыты для встреч и готовы показать наши действующие точки.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="contact-header reveal">
+        <h2>Хотите стать нашим партнером?</h2>
+        <p>Свяжитесь с нами и начните прибыльный бизнес с проверенной франшизой Beershop.</p>
+      </div>
+      <div class="contact-grid">
+        <a href="https://t.me/Kulikovsergey81" target="_blank" class="contact-tile reveal">
+          <div class="contact-tile-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.28-.02-.12.03-2.02 1.28-5.69 3.77-.54.37-1.03.55-1.47.54-.48-.01-1.41-.27-2.1-.5-.85-.28-1.52-.43-1.46-.91.03-.25.38-.51 1.05-.78 4.12-1.79 6.87-2.97 8.26-3.54 3.93-1.62 4.75-1.9 5.28-1.91.12 0 .37.03.54.17.14.12.18.28.2.45-.01.06.01.24 0 .37z" fill="currentColor"/></svg>
+          </div>
+          <span class="contact-tile-label">Telegram</span>
+          <span class="contact-tile-value">@Kulikovsergey81</span>
+        </a>
+        <a href="tel:88003339961" class="contact-tile reveal">
+          <div class="contact-tile-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M6.62 10.79c1.44 2.83 3.76 5.15 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="currentColor"/></svg>
+          </div>
+          <span class="contact-tile-label">Телефон</span>
+          <span class="contact-tile-value">8 (800) 333 99 61</span>
+        </a>
+        <a href="mailto:beershopset2014@gmail.com" class="contact-tile reveal">
+          <div class="contact-tile-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="currentColor"/></svg>
+          </div>
+          <span class="contact-tile-label">Email</span>
+          <span class="contact-tile-value">beershopset2014@gmail.com</span>
+        </a>
+        <div class="contact-tile contact-tile--static reveal">
+          <div class="contact-tile-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="currentColor"/></svg>
+          </div>
+          <span class="contact-tile-label">Сайт</span>
+          <span class="contact-tile-value">beershopfranchise.ru</span>
+        </div>
+      </div>
+      <div class="contact-actions reveal">
+        <a href="https://t.me/Kulikovsergey81" target="_blank" class="btn contact-btn-tg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.28-.02-.12.03-2.02 1.28-5.69 3.77-.54.37-1.03.55-1.47.54-.48-.01-1.41-.27-2.1-.5-.85-.28-1.52-.43-1.46-.91.03-.25.38-.51 1.05-.78 4.12-1.79 6.87-2.97 8.26-3.54 3.93-1.62 4.75-1.9 5.28-1.91.12 0 .37.03.54.17.14.12.18.28.2.45-.01.06.01.24 0 .37z" fill="currentColor"/></svg>
+          Написать в Telegram
+        </a>
+        <a href="tel:88003339961" class="btn btn-ghost contact-btn-call">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6.62 10.79c1.44 2.83 3.76 5.15 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="currentColor"/></svg>
+          Позвонить
+        </a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-brand">
+        <div class="logo">Beershop <span>Franchise</span></div>
+        <p>Франшиза сети магазинов крафтового пива. Собственное производство, стабильный бизнес, проверенная модель.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">О компании</a>
+        <a href="#franchise">Франшиза</a>
+        <a href="#advantages">Преимущества</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="footer-cta">
+        <a href="презентация БИР ШОП.pdf" download class="btn">Получить презентацию</a>
+        <span>beershopfranchise.ru</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Галерея — Beershop Franchise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;600;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page gallery-page">
+    <header class="gallery-header">
+      <div class="topbar">
+        <a href="index.html" class="logo">Beershop <span>Franchise</span></a>
+        <nav class="nav" id="main-nav">
+          <a href="index.html#about">О компании</a>
+          <a href="index.html#franchise">Франшиза</a>
+          <a href="gallery.html" class="nav-active">Галерея</a>
+          <a href="index.html#contact">Контакты</a>
+        </nav>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Меню" aria-expanded="false">&#9776;</button>
+      </div>
+
+      <div class="gallery-hero">
+        <p class="eyebrow">Фотогалерея</p>
+        <h1>Наши точки изнутри и снаружи</h1>
+        <p class="lead">Реальные фотографии франчайзинговых точек Beershop — фасады, интерьеры, витрины и ассортимент.</p>
+      </div>
+    </header>
+
+    <section class="gallery-section">
+      <div class="gallery-filters" role="tablist" aria-label="Фильтр фотографий">
+        <button class="filter-btn active" data-filter="all">Все фото</button>
+        <button class="filter-btn" data-filter="main">Основной магазин</button>
+        <button class="filter-btn" data-filter="oktyabrskaya">Октябрьская</button>
+        <button class="filter-btn" data-filter="beershop2020">Beershop 2020</button>
+      </div>
+
+      <div class="gallery-counter">
+        <span id="photo-count">0</span> фото
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid">
+        <!-- Контент загружается динамически из gallery.json -->
+      </div>
+      </div>
+    </section>
+
+    <section class="gallery-cta">
+      <div class="contact-card reveal">
+        <div>
+          <h2>Хотите такую же точку?</h2>
+          <p>Оставьте заявку — подберём формат, стиль и план запуска под ваш город.</p>
+        </div>
+        <div class="contact-actions">
+          <a href="index.html#contact" class="btn">Обсудить запуск</a>
+          <a href="index.html" class="btn btn-ghost">На главную</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Beershop <span>Franchise</span></a>
+        <p>Франшиза сети магазинов крафтового пива. Собственное производство, стабильный бизнес, проверенная модель.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html#about">О компании</a>
+        <a href="index.html#franchise">Франшиза</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="index.html#faq">FAQ</a>
+      </div>
+      <div class="footer-cta">
+        <button class="btn">Получить презентацию</button>
+        <span>beershopfranchise.ru</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фото" hidden>
+    <button class="lightbox-close" aria-label="Закрыть">&times;</button>
+    <button class="lightbox-prev" aria-label="Предыдущее фото">&#8249;</button>
+    <button class="lightbox-next" aria-label="Следующее фото">&#8250;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="" />
+    </div>
+    <div class="lightbox-counter">
+      <span id="lightbox-current">1</span> / <span id="lightbox-total">79</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const countEl = document.getElementById('photo-count');
+    const grid = document.getElementById('gallery-grid');
+    let currentFilter = 'all';
+
+    /* ── Render gallery from data ── */
+    function renderGallery(data) {
+      const all = [
+        ...data.main.map(e => ({ ...e, cat: 'main' })),
+        ...data.oktyabrskaya.map(e => ({ ...e, cat: 'oktyabrskaya' })),
+        ...data.beershop2020.map(e => ({ ...e, cat: 'beershop2020' })),
+      ];
+      grid.innerHTML = all.map(e => `
+        <div class="gallery-item" data-category="${e.cat}">
+          <img src="source/${e.file}" alt="${e.alt || ''}" loading="lazy" onerror="this.parentElement.style.display='none'" />
+        </div>`).join('');
+      applyFilter(currentFilter);
+    }
+
+    function applyFilter(filter) {
+      currentFilter = filter;
+      const items = grid.querySelectorAll('.gallery-item');
+      let visible = 0;
+      items.forEach(item => {
+        const show = filter === 'all' || item.dataset.category === filter;
+        item.style.display = show ? '' : 'none';
+        if (show) visible++;
+      });
+      countEl.textContent = visible;
+      updateLightboxItems();
+      observeGalleryItems();
+    }
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        applyFilter(btn.dataset.filter);
+      });
+    });
+
+    /* ── Load from gallery.json ── */
+    fetch('gallery.json?v=' + Date.now())
+      .then(r => r.ok ? r.json() : null)
+      .then(data => {
+        if (data) renderGallery(data);
+      })
+      .catch(() => {});
+
+    /* ── Gallery Appear Animation ── */
+    const galleryObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+          }
+        });
+      },
+      { threshold: 0.1, rootMargin: '0px 0px -5% 0px' }
+    );
+
+    function observeGalleryItems() {
+      document.querySelectorAll('.gallery-item').forEach((item, i) => {
+        if (item.style.display === 'none') return;
+        item.classList.remove('is-visible');
+        item.style.transitionDelay = `${Math.min(i * 0.04, 0.6)}s`;
+        galleryObserver.observe(item);
+      });
+    }
+    observeGalleryItems();
+
+    /* ── Lightbox ── */
+    const lightbox = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lightbox-img');
+    const lbCurrent = document.getElementById('lightbox-current');
+    const lbTotal = document.getElementById('lightbox-total');
+    let lbItems = [];
+    let lbIndex = 0;
+
+    function updateLightboxItems() {
+      lbItems = Array.from(document.querySelectorAll('.gallery-item')).filter(
+        i => i.style.display !== 'none'
+      );
+      lbTotal.textContent = lbItems.length;
+    }
+    updateLightboxItems();
+
+    document.getElementById('gallery-grid').addEventListener('click', e => {
+      const item = e.target.closest('.gallery-item');
+      if (!item || item.style.display === 'none') return;
+      lbIndex = lbItems.indexOf(item);
+      openLightbox();
+    });
+
+    function openLightbox() {
+      const img = lbItems[lbIndex].querySelector('img');
+      lbImg.src = img.src;
+      lbImg.alt = img.alt;
+      lbCurrent.textContent = lbIndex + 1;
+      lightbox.hidden = false;
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      lightbox.hidden = true;
+      document.body.style.overflow = '';
+    }
+
+    function navigate(dir) {
+      lbIndex = (lbIndex + dir + lbItems.length) % lbItems.length;
+      const img = lbItems[lbIndex].querySelector('img');
+      lbImg.style.opacity = '0';
+      setTimeout(() => {
+        lbImg.src = img.src;
+        lbImg.alt = img.alt;
+        lbCurrent.textContent = lbIndex + 1;
+        lbImg.style.opacity = '1';
+      }, 150);
+    }
+
+    document.querySelector('.lightbox-close').addEventListener('click', closeLightbox);
+    document.querySelector('.lightbox-prev').addEventListener('click', () => navigate(-1));
+    document.querySelector('.lightbox-next').addEventListener('click', () => navigate(1));
+
+    lightbox.addEventListener('click', e => {
+      if (e.target === lightbox || e.target.classList.contains('lightbox-content')) closeLightbox();
+    });
+
+    document.addEventListener('keydown', e => {
+      if (lightbox.hidden) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') navigate(-1);
+      if (e.key === 'ArrowRight') navigate(1);
+    });
+  </script>
+</body>
+</html>

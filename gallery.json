@@ -1,0 +1,324 @@
+{
+  "main": [
+    {
+      "file": "compressed_001.jpg",
+      "alt": "Фасад Boiler Store — крафтовая пивоварня"
+    },
+    {
+      "file": "compressed_002.jpg",
+      "alt": "Boiler Store — общий вид с улицы"
+    },
+    {
+      "file": "compressed_080.jpg",
+      "alt": "Beer Shop — торжественное открытие"
+    },
+    {
+      "file": "compressed_082.jpg",
+      "alt": "Beer Shop — вид на вход с баннерами"
+    },
+    {
+      "file": "compressed_085.jpg",
+      "alt": "Beer Shop — вывеска крупным планом"
+    },
+    {
+      "file": "compressed_006.jpg",
+      "alt": "Интерьер магазина — общий вид зала"
+    },
+    {
+      "file": "compressed_010.jpg",
+      "alt": "Прилавок — снеки и закуски к пиву"
+    },
+    {
+      "file": "compressed_011.jpg",
+      "alt": "Стена с пивными кранами розлива"
+    },
+    {
+      "file": "compressed_013.jpg",
+      "alt": "Beer Shop — зона с холодильниками"
+    },
+    {
+      "file": "compressed_017.jpg",
+      "alt": "Полки с орехами и закусками"
+    },
+    {
+      "file": "compressed_020.jpg",
+      "alt": "Холодильник с ассортиментом пива"
+    },
+    {
+      "file": "compressed_021.jpg",
+      "alt": "Пиво в бутылках — витрина холодильника"
+    },
+    {
+      "file": "compressed_024.jpg",
+      "alt": "Диспенсеры с орехами и снеками на развес"
+    },
+    {
+      "file": "compressed_030.jpg",
+      "alt": "Черкесское живое пиво с гренками"
+    },
+    {
+      "file": "compressed_032.jpg",
+      "alt": "Пиво Крым lager — линейка с закусками"
+    },
+    {
+      "file": "compressed_035.jpg",
+      "alt": "Барные гренки и хрустящие полоски"
+    },
+    {
+      "file": "compressed_037.jpg",
+      "alt": "Гренки Wave — линейка вкусов"
+    },
+    {
+      "file": "compressed_041.jpg",
+      "alt": "Kelvish premium — крафтовый напиток"
+    },
+    {
+      "file": "compressed_044.jpg",
+      "alt": "Таганрогское пиво Boiler Store — собственная марка"
+    },
+    {
+      "file": "compressed_046.jpg",
+      "alt": "Семечки Крутой Окер — три вкуса"
+    },
+    {
+      "file": "compressed_048.jpg",
+      "alt": "Азиатские снеки и лапша на полке"
+    }
+  ],
+  "oktyabrskaya": [
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_001.jpg",
+      "alt": "Октябрьская — фото 1"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_002.jpg",
+      "alt": "Октябрьская — фото 2"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_003.jpg",
+      "alt": "Октябрьская — фото 3"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_004.jpg",
+      "alt": "Октябрьская — фото 4"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_005.jpg",
+      "alt": "Октябрьская — фото 5"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_006.jpg",
+      "alt": "Октябрьская — фото 6"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_007.jpg",
+      "alt": "Октябрьская — фото 7"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_008.jpg",
+      "alt": "Октябрьская — фото 8"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_009.jpg",
+      "alt": "Октябрьская — фото 9"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_010.jpg",
+      "alt": "Октябрьская — фото 10"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_011.jpg",
+      "alt": "Октябрьская — фото 11"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_012.jpg",
+      "alt": "Октябрьская — фото 12"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_013.jpg",
+      "alt": "Октябрьская — фото 13"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_014.jpg",
+      "alt": "Октябрьская — фото 14"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_015.jpg",
+      "alt": "Октябрьская — фото 15"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_016.jpg",
+      "alt": "Октябрьская — фото 16"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_017.jpg",
+      "alt": "Октябрьская — фото 17"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_018.jpg",
+      "alt": "Октябрьская — фото 18"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_019.jpg",
+      "alt": "Октябрьская — фото 19"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_020.jpg",
+      "alt": "Октябрьская — фото 20"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_021.jpg",
+      "alt": "Октябрьская — фото 21"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_023.jpg",
+      "alt": "Октябрьская — фото 23"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_031.jpg",
+      "alt": "Октябрьская — фото 31"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_032.jpg",
+      "alt": "Октябрьская — фото 32"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_034.jpg",
+      "alt": "Октябрьская — фото 34"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_047.jpg",
+      "alt": "Октябрьская — фото 47"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_053.jpg",
+      "alt": "Октябрьская — фото 53"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_061.jpg",
+      "alt": "Октябрьская — фото 61"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_062.jpg",
+      "alt": "Октябрьская — фото 62"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_064.jpg",
+      "alt": "Октябрьская — фото 64"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_066.jpg",
+      "alt": "Октябрьская — фото 66"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_077.jpg",
+      "alt": "Октябрьская — фото 77"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_078.jpg",
+      "alt": "Октябрьская — фото 78"
+    },
+    {
+      "file": "17 02 2023 Октябрьская_compressed/compressed_094.jpg",
+      "alt": "Октябрьская — фото 94"
+    }
+  ],
+  "beershop2020": [
+    {
+      "file": "Beershop 07 11 2020_compressed/compressed_001.jpg",
+      "alt": "Beershop 2020 — фото 1"
+    },
+    {
+      "file": "Beershop 07 11 2020_compressed/compressed_002.jpg",
+      "alt": "Beershop 2020 — фото 2"
+    },
+    {
+      "file": "Beershop 07 11 2020_compressed/compressed_003.jpg",
+      "alt": "Beershop 2020 — фото 3"
+    },
+    {
+      "file": "Beershop 07 11 2020_compressed/compressed_012.jpg",
+      "alt": "Beershop 2020 — фото 12"
+    },
+    {
+      "file": "Beershop 07 11 2020_compressed/compressed_013.jpg",
+      "alt": "Beershop 2020 — фото 13"
+    },
+    {
+      "file": "Beershop 07 11 2020_compressed/compressed_014.jpg",
+      "alt": "Beershop 2020 — фото 14"
+    },
+    {
+      "file": "Beershop 07 11 2020_compressed/compressed_015.jpg",
+      "alt": "Beershop 2020 — фото 15"
+    },
+    {
+      "file": "Beershop 07 11 2020_compressed/compressed_016.jpg",
+      "alt": "Beershop 2020 — фото 16"
+    },
+    {
+      "file": "Beershop 07 11 2020_compressed/compressed_017.jpg",
+      "alt": "Beershop 2020 — фото 17"
+    },
+    {
+      "file": "Beershop 07 11 2020_compressed/compressed_018.jpg",
+      "alt": "Beershop 2020 — фото 18"
+    },
+    {
+      "file": "Beershop 07 11 2020_compressed/compressed_025.jpg",
+      "alt": "Beershop 2020 — фото 25"
+    },
+    {
+      "file": "Beershop 07 11 2020_compressed/compressed_027.jpg",
+      "alt": "Beershop 2020 — фото 27"
+    },
+    {
+      "file": "Beershop 07 11 2020_compressed/compressed_028.jpg",
+      "alt": "Beershop 2020 — фото 28"
+    },
+    {
+      "file": "Beershop 07 11 2020_compressed/compressed_029.jpg",
+      "alt": "Beershop 2020 — фото 29"
+    },
+    {
+      "file": "Beershop 07 11 2020_compressed/compressed_030.jpg",
+      "alt": "Beershop 2020 — фото 30"
+    },
+    {
+      "file": "Beershop 07 11 2020_compressed/compressed_031.jpg",
+      "alt": "Beershop 2020 — фото 31"
+    },
+    {
+      "file": "Beershop 07 11 2020_compressed/compressed_032.jpg",
+      "alt": "Beershop 2020 — фото 32"
+    },
+    {
+      "file": "Beershop 07 11 2020_compressed/compressed_041.jpg",
+      "alt": "Beershop 2020 — фото 41"
+    },
+    {
+      "file": "Beershop 07 11 2020_compressed/compressed_042.jpg",
+      "alt": "Beershop 2020 — фото 42"
+    },
+    {
+      "file": "Beershop 07 11 2020_compressed/compressed_043.jpg",
+      "alt": "Beershop 2020 — фото 43"
+    },
+    {
+      "file": "Beershop 07 11 2020_compressed/compressed_044.jpg",
+      "alt": "Beershop 2020 — фото 44"
+    },
+    {
+      "file": "Beershop 07 11 2020_compressed/compressed_045.jpg",
+      "alt": "Beershop 2020 — фото 45"
+    },
+    {
+      "file": "Beershop 07 11 2020_compressed/compressed_046.jpg",
+      "alt": "Beershop 2020 — фото 46"
+    },
+    {
+      "file": "Beershop 07 11 2020_compressed/compressed_047.jpg",
+      "alt": "Beershop 2020 — фото 47"
+    }
+  ]
+}
